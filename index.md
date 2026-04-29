@@ -1,0 +1,21 @@
+# Hello World
+
+This is my home page! My name is Your Name and I am a student at [Cal State Fullerton](http://www.fullerton.edu/) and my major is Computer Science with a Cybersecurity concentrate.
+
+## Computer Science Projects
+
+My GitHub page is jgolla2304.github.io
+
+### CPSC 120
+
+* Lab 6, part 2
+
+    It was entertaining to be able to implement the basics of what I had learned to technically build a game I was familiar with. It was the first thing I went home and showed to my parents because I was proud of it.
+
+ Lab 9, part 2
+
+    I chose this because I remember being so stuck on one last step of part two with my while-loop, and every TA was with us trying to make part-2 work correctly, and it was so satisfying to get it with 2 minutes to spare.
+
+ Lab 10, part 2
+
+  I was stuck on part 2 ended up meeting with my partner outside of class on this, and would have missed out on a major part of the concept of this lab if I hadn’t tried to cooperate with my partner.
